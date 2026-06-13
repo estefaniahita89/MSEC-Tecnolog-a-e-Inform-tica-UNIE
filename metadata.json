@@ -1,0 +1,6 @@
+{
+  "name": "Plan Curricular de Especialidad",
+  "description": "Visualiza, edita y conecta conceptos transversales entre Diseño Curricular y Didáctica de Tecnología en un mapa de correspondencias curricular interactivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
